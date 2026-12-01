@@ -4,8 +4,8 @@ import hashlib, hmac, json, os, sqlite3, time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlparse
 
-BOT_TOKEN=os.environ.get("BOT_TOKEN","").strip()
-ADMIN_ID=int(os.environ.get("ADMIN_ID","0") or 0)
+BOT_TOKEN=os.environ.get("BOT_TOKEN","9216791739:AAF-YVwC07ymWDAE41hAMwnrmnwEf1QTcpc").strip()
+ADMIN_ID=int(os.environ.get("ADMIN_ID","9216791739") or 0)
 DB_PATH=os.environ.get("DB_PATH","gift_miner.sqlite3")
 PORT=int(os.environ.get("PORT","8000"))
 UPGRADES=[(1,"Basic Mining Rig",10,0),(2,"Advanced GPU",35,500),(3,"Pro GPU",100,2500),(4,"Ultra Server",300,12000),(5,"Quantum Farm",900,60000)]
