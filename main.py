@@ -40,8 +40,8 @@ load_dotenv()
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 log = logging.getLogger("max_market")
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
-ADMIN_IDS = {int(x) for x in os.getenv("ADMIN_IDS", "").replace(" ", "").split(",") if x.isdigit()}
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9163853407:AAEuma5E6D21xsbdoL8A2EBp9dOy5Emnv-k").strip()
+ADMIN_IDS = {int(x) for x in os.getenv("ADMIN_IDS", "9155739303").replace(" ", "").split(",") if x.isdigit()}
 CRYPTO_PAY_TOKEN = os.getenv("CRYPTO_PAY_TOKEN", "").strip()
 XROCKET_TOKEN = os.getenv("XROCKET_TOKEN", "").strip()
 XROCKET_BASE = os.getenv("XROCKET_BASE", "https://pay.api.xrocket.exchange").rstrip("/")
