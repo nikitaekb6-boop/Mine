@@ -1,0 +1,5 @@
+aiogram>=3.4,<4
+aiohttp
+aiosqlite
+cryptography
+python-dotenv
