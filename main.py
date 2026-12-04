@@ -20,10 +20,10 @@ from aiogram.types import Message, CallbackQuery, InlineKeyboardMarkup, InlineKe
 # DB_PATH = /data/database.db  (attach a Railway Volume at /data)
 # ============================================================
 
-TOKEN = os.getenv("BOT_TOKEN", "").strip()
+TOKEN = os.getenv("BOT_TOKEN", "9000885326:AAEw1gy5hADNfUokfWrO4QvS6aWI8R8vQ9o").strip()
 ADMIN_IDS = {
     int(value.strip())
-    for value in os.getenv("ADMIN_IDS", "").split(",")
+    for value in os.getenv("ADMIN_IDS", "9155739303").split(",")
     if value.strip().isdigit()
 }
 DB_PATH = os.getenv("DB_PATH", "database.db")
