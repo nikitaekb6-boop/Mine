@@ -31,7 +31,7 @@ from aiogram.utils.keyboard import InlineKeyboardBuilder
 # ============================================================
 
 # Токен главного бота задаётся в переменных окружения Railway.
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8822491183:AAGoZDi6VjEwhVgVTpZ7PUvWsi6lW_dc354").strip()
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9205780621:AAFwmpAgFsB5z82XQhZ-eP8mKIZXMxeigoA").strip()
 
 # ID администраторов через ADMIN_IDS=123456789,987654321.
 ADMIN_IDS = {
